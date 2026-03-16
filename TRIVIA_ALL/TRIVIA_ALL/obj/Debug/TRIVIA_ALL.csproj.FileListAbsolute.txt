@@ -1,0 +1,11 @@
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\bin\Debug\TRIVIA_ALL.exe.config
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\bin\Debug\TRIVIA_ALL.exe
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\bin\Debug\TRIVIA_ALL.pdb
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.csproj.AssemblyReference.cache
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.formInicio.resources
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.Properties.Resources.resources
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.csproj.GenerateResource.cache
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.csproj.CoreCompileInputs.cache
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.exe
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.pdb
+C:\Users\cdmc2\OneDrive\Escritorio\TRABAJOS\fundamentos_programacion\TRIVIA_ALL\TRIVIA_ALL\obj\Debug\TRIVIA_ALL.Form2.resources
